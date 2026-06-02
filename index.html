@@ -145,19 +145,27 @@
 
     .hero-logo-wrap {
       position: relative;
-      width: min(980px, 94%);
+      width: 100%;
+      max-width: 600px;
+      margin: 0 auto;
       animation: heroFadeIn 1.1s cubic-bezier(0.22,1,0.36,1) both;
     }
 
     .hero-logo-wrap img {
       width: 100%;
+      max-width: 600px;
       height: auto;
       display: block;
+      margin: 0 auto;
+      object-fit: contain;
       filter:
         drop-shadow(0 0 60px rgba(45,156,219,0.5))
         drop-shadow(0 0 120px rgba(45,156,219,0.25))
         drop-shadow(0 24px 56px rgba(0,0,0,0.65));
     }
+
+    @media (max-width: 991px) { .hero-logo-wrap { max-width: 400px; } }
+    @media (max-width: 640px) { .hero-logo-wrap { max-width: 280px; } }
 
     @keyframes heroFadeIn {
       from { opacity: 0; transform: scale(0.96) translateY(18px); }
@@ -758,11 +766,6 @@
         <div class="hero-tagline">Intelligent Workflow Automation &nbsp;·&nbsp; Apropos Group LLC</div>
         <div class="hero-headline">
           Every call, form &amp; lead —<br><em>captured, structured, ready.</em>
-        </div>
-        <div class="hero-actions">
-          <a class="btn-primary" href="#products">
-            Explore Our Products <span style="font-size:0.8rem;">→</span>
-          </a>
         </div>
         <div class="hero-stats-bar">
           <div class="hero-stats-inner">
